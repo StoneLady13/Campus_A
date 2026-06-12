@@ -1,0 +1,13 @@
+{
+  "name": "le-gourmet-pdf-tools",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Outils de conversion Markdown vers PDF avec diagrammes Mermaid",
+  "scripts": {
+    "pdf": "node tools/md-to-pdf.js"
+  },
+  "dependencies": {
+    "marked": "^12.0.0",
+    "puppeteer-core": "^23.0.0"
+  }
+}

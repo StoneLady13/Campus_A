@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Logs et caches
+*.log
+.DS_Store
+Thumbs.db
+
+# Fichiers temporaires
+*.tmp
+*.tmp.html
+*.swp
+*~
+
+# IDE / editeurs
+.vscode/
+.idea/
+*.sublime-*
+
+# Fichiers compiles
+*.cache
+
+# Donnees sensibles
+config/database.local.php
+.env
+.env.local
+*.local
+
+# PHP
+*.lock
+
+# Uploads utilisateur (a adapter selon besoin)
+uploads/
+public/uploads/
+
+# Sauvegardes BD
+*.sql.bak
+backup/
