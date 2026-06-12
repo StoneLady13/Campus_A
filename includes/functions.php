@@ -2,7 +2,7 @@
 // Fonctions utilitaires
 
 function format_prix($montant) {
-    return number_format((float)$montant, 2, ',', ' ') . ' ' . CURRENCY;
+    return number_format((float)$montant, 0, ',', ' ') . ' ' . CURRENCY;
 }
 
 function format_date($date, $with_time = false) {
@@ -41,6 +41,7 @@ function badge_statut($statut) {
         'servie' => 'success', 'servi' => 'success', 'payee' => 'success',
         'commandee' => 'info', 'livree' => 'success',
         'especes' => 'success', 'carte' => 'primary', 'cheque' => 'info', 'en_ligne' => 'warning',
+        'virement' => 'primary', 'prelevement' => 'info', 'mobile_money' => 'warning',
         'sur_place' => 'primary', 'emporter' => 'info', 'livraison' => 'warning',
         'entree' => 'success', 'sortie' => 'danger', 'ajustement' => 'warning',
     ];

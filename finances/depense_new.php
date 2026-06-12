@@ -73,10 +73,11 @@ require __DIR__ . '/../includes/header.php';
                         <label>Mode de paiement</label>
                         <select name="mode_paiement" class="form-select">
                             <option value="virement">Virement</option>
+                            <option value="mobile_money">Mobile Money (MoMo / Orange Money)</option>
+                            <option value="especes">Espèces</option>
                             <option value="prelevement">Prélèvement</option>
                             <option value="carte">Carte bancaire</option>
                             <option value="cheque">Chèque</option>
-                            <option value="especes">Espèces</option>
                         </select>
                     </div>
                 </div>

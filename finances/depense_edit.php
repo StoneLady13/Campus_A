@@ -70,8 +70,8 @@ require __DIR__ . '/../includes/header.php';
                     <div class="col-md-6 mb-3"><label>Montant (<?= CURRENCY ?>) *</label><input type="number" step="0.01" min="0" name="montant" class="form-control" required value="<?= e($d['montant']) ?>"></div>
                     <div class="col-md-6 mb-3"><label>Mode de paiement</label>
                         <select name="mode_paiement" class="form-select">
-                            <?php foreach (['virement','prelevement','carte','cheque','especes'] as $m): ?>
-                                <option value="<?= $m ?>" <?= $d['mode_paiement']===$m?'selected':'' ?>><?= ucfirst($m) ?></option>
+                            <?php foreach (['virement'=>'Virement','mobile_money'=>'Mobile Money','especes'=>'Espèces','prelevement'=>'Prélèvement','carte'=>'Carte bancaire','cheque'=>'Chèque'] as $k=>$v): ?>
+                                <option value="<?= $k ?>" <?= $d['mode_paiement']===$k?'selected':'' ?>><?= $v ?></option>
                             <?php endforeach; ?>
                         </select>
                     </div>
