@@ -1,19 +1,21 @@
-# Le Gourmet — Système de gestion de restaurant
+# Campus_A — Le Gourmet
 
-Application web full-stack pour la gestion complète d'un restaurant gastronomique.
+Projet d'application de restauration développé dans le cadre d'un cursus académique.
+
+Application web full-stack pour la gestion complète d'un restaurant (adaptation camerounaise).
 Stack : **PHP 8 / MySQL / Bootstrap 5** — sans framework, déployable en quelques minutes sur WAMP.
 
 ## Aperçu
 
 - 🍽️ Plan de salle interactif avec gestion des tables
-- 📋 Catalogue de menu (catégories + plats) avec disponibilité
+- 📋 Catalogue de menu camerounais (Ndolé, Eru, Poulet DG, Achu, Mbongo Tchobi…)
 - 🛒 Prise de commande par le serveur avec panier dynamique
 - 🔥 Écran cuisine temps réel avec suivi des plats
-- 💳 Caisse et facturation multi-modes (espèces, carte, chèque, en ligne)
+- 💳 Caisse et facturation multi-modes (espèces, carte, chèque, Mobile Money)
 - 📦 Stock d'ingrédients avec décrémentation automatique et seuil d'alerte
-- 🚚 Fournisseurs et commandes d'achat
+- 🚚 Fournisseurs locaux (Mokolo, Mboppi, Pêcherie du Wouri…) et commandes d'achat
 - 📊 Tableau de bord manager avec KPI temps réel
-- 💰 Module finances : recettes, dépenses, bénéfice (hebdo / mensuel / annuel)
+- 💰 Module finances : CA, dépenses, marge (ENEO, CAMWATER, Camtel, CNPS, DGI…)
 - 🌐 Site public élégant avec réservation en ligne
 - 🔐 Multi-rôles : manager, serveur, cuisine, caissier, client
 
@@ -63,6 +65,7 @@ node tools/md-to-pdf.js
 - **Typographie** : Playfair Display + Inter (Google Fonts)
 - **BDD** : MySQL 5.7+ / MariaDB 10+
 - **Serveur** : Apache (WAMP, XAMPP, MAMP, LAMP)
+- **Localisation** : FCFA, TVA 19.25%, fuseau Africa/Douala
 
 ## Licence
 
